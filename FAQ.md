@@ -18,3 +18,8 @@ If Volume² runs as Administrator, Windows 10 does not load it. To fix this, you
 ### 4. Where is Config.ini located?
 
 Open program Settings - System tab - Open profile folder.
+
+### 5. Stops working after awhile.
+
+Open program Settings - System tab - enable option Restart the hooks every 500 ms.
+
