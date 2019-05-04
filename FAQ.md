@@ -14,3 +14,7 @@ If Volume² runs as Administrator, Windows 10 does not load it. To fix this, you
 _[Main]_
 _AutoRun=0_
 _ScheduleAutoRun=1_
+
+### 4. Where is Config.ini located?
+
+Open program Settings - System tab - Open profile folder.
