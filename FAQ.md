@@ -23,3 +23,6 @@ Open program Settings - System tab - Open profile folder.
 
 Open program Settings - System tab - enable option Restart the hooks every 500 ms.
 
+### 6. Fn keys
+
+Fn keys can not be assigned as hotkeys, because they do not generate codes that can be hooked.
