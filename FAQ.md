@@ -26,3 +26,9 @@ Open program Settings - System tab - enable option Restart the hooks every 500 m
 ### 6. Fn keys
 
 Fn keys can not be assigned as hotkeys, because they do not generate codes that can be hooked.
+
+### 7. Incompatibility
+
+Some programs incompatible with Volume²:
+Logitech SetPoint: Smooth scrolling must be disabled.
+A4 OscarX7 does not work correctly.
