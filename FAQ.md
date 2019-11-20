@@ -32,3 +32,8 @@ Fn keys can not be assigned as hotkeys, because they do not generate codes that 
 Some programs incompatible with Volume²:
 > Logitech SetPoint: Smooth scrolling must be disabled.\
 > A4 OscarX7 does not work correctly.
+
+### 8. Hide Windows default volume OSD
+You can use Volume² to hide system volume OSD.
+You should configure Hotkeys as showed below:
+
