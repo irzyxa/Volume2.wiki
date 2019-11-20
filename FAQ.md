@@ -34,6 +34,6 @@ Some programs incompatible with Volume²:
 > A4 OscarX7 does not work correctly.
 
 ### 8. Hide Windows default volume OSD
-You can use Volume² to hide [system volume OSD](https://github.com/irzyxa/Volume2/raw/master/Pictures/Windows_Default_Volume_OSD.png)..
+You can use Volume² to hide [system volume OSD](https://github.com/irzyxa/Volume2/raw/master/Pictures/Windows_Default_Volume_OSD.png).\
 You should configure Hotkeys as showed below:
 ![](https://github.com/irzyxa/Volume2/raw/master/Pictures/Volume2_Hide_Windows_Volume_OSD.png)
