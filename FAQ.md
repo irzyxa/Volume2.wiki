@@ -40,6 +40,6 @@ You should configure Hotkeys as showed below:
 
 ### 9. Silent installation
 For silent installation please use an installer from [this page](https://irzyxa.blogspot.com/p/downloads.html) with key **/silent**. Also this key supports the following parameters:
-> AutoRun_off - disables autorun option 
-> RunProgramSettings_off - disables run program settings after installation
+> AutoRun_off - disables autorun option\
+> RunProgramSettings_off - disables run program settings after installation\
 > RunProgram_off - disables run program after installation
