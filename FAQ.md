@@ -37,3 +37,9 @@ Some programs incompatible with Volume²:
 Volume² can help you hide [system volume OSD](https://github.com/irzyxa/Volume2/raw/master/Pictures/Windows_Default_Volume_OSD.png).\
 You should configure Hotkeys as showed below:
 ![](https://github.com/irzyxa/Volume2/raw/master/Pictures/Volume2_Hide_Windows_Volume_OSD.png)
+
+### 9. Silent installation
+For silent installation please use an installer from [this page](https://irzyxa.blogspot.com/p/downloads.html) with key **/silent**. Also this key supports the following parameters:
+> AutoRun_off - disables autorun option 
+> RunProgramSettings_off - disables run program settings after installation
+> RunProgram_off - disables run program after installation
