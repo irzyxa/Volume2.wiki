@@ -2,7 +2,7 @@
 
 ### 1. Volume² does not work in programs that ran as Administrator.
 
-You should run Volume² as Administrator. To do this open Settings - System tab and check Run as Administrator. Restart program.
+You should run Volume² as Administrator. To do this open Settings - System tab and check **Run as Administrator** and **Run program at Windows startup** change to **As Task**. Restart program.
 
 ### 2. How does Volume² adjust the brightness?
 
