@@ -44,3 +44,8 @@ For silent installation please use an installer from [this page](https://irzyxa.
 > AutoRun_off - disables autorun option\
 > RunProgramSettings_off - disables run program settings after installation\
 > RunProgram_off - disables run program after installation
+
+### 10. Startup "as program" vs run "as task". What is the difference?
+When you use autorun as program in this case will be used system registry and you can see program in Task Manager, Startup tab (does not work for run as administrator). If you want to use run as administrator and run program on Windows startup you must use Startup as task, in this case Task Scheduler will be used and task will be created for autorun with highest privileges. As task also can be used for common user but in this case task will be created without highest privileges and this equals to startup as program.
+So for usual work it is enough to use Startup as program.
+For "Run as administrator" there is only one option for using autorun - Startup as task.
