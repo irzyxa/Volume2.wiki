@@ -52,5 +52,8 @@ For "Run as administrator" there is only one option for using autorun - Startup 
 
 ### 11. How to make the volume icon and device icon displayed together?
 ![image](https://user-images.githubusercontent.com/5119360/161046963-f40b934c-1dcb-47b2-b176-c460abf8572b.png)
+<details>
+  <summary>Click to expand!</summary>
 ![VolumeAndDeviceIconsTogether](https://user-images.githubusercontent.com/5119360/161047017-d9742102-4e6d-45d8-8ef6-bb2290451ce9.gif)
+</details>
 
