@@ -6,7 +6,7 @@ You should run Volume² as Administrator. To do this open Settings - System tab 
 
 ### 2. How does Volume² adjust the brightness?
 
-Volume² can adjust the brightness. To enable this option you should add hotkeys Brightness+/-/*. Brightness is changed programmatically.
+Volume² can adjust the brightness. To enable this option you should add hotkeys Brightness+/-/*. Brightness is changed programmatically if it is not possible to use standard Windows API.
 
 ### 3. Autorun does not work on Windows 10.
 
