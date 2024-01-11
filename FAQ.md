@@ -56,6 +56,7 @@ For "Run as administrator" there is only one option for using autorun - Startup 
 
 ### 12. Settings window opens up every time program starts
 Sometimes program can be added to autorun twice. To remove it please open Task Manager - Startup and disable one of items Volume2.
+
 ![image](https://github.com/irzyxa/Volume2/assets/5119360/c906baee-8110-45f9-b44e-02ada2585b87)
 
 
