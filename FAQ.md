@@ -59,4 +59,7 @@ Sometimes program can be added to autorun twice. To remove it please open Task M
 
 ![image](https://github.com/irzyxa/Volume2/assets/5119360/c906baee-8110-45f9-b44e-02ada2585b87)
 
+### 13. There is a way to go back to having single-click work in the "Audio device manager" window.
+
+![image](https://github.com/irzyxa/Volume2/assets/5119360/75ba0b3b-1f66-4db0-aedd-da1eb393f74c)
 
