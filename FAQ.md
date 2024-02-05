@@ -17,7 +17,8 @@ If Volume² runs as Administrator, Windows 10 does not load it. To fix this, you
 
 ### 4. Where is Config.ini located?
 
-Open program Settings - System tab - Open profile folder.
+Open program Settings - System tab - Open profile folder.\
+Usually, it is: C:\Users\%USER%\AppData\Roaming\Volume2
 
 ### 5. Stops working after awhile.
 
