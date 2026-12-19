@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | **Installer** | Normal use on your own PC | Simplest. Handles upgrades for you. |
 | **Portable** | USB stick, locked-down PC, no installer wanted | You carry your settings across updates yourself. |
-| **Microsoft Store / Steam** | You want automatic store updates | These channels receive more stable, older builds; newer builds appear on GitHub first. |
+| **Microsoft Store / Steam** | You want automatic store updates |
 | **Chocolatey** | Scripted or fleet installs | `volume2` = installer, `volume2.portable` = portable. |
 | **GitHub Releases** | You want the newest fixes | https://github.com/irzyxa/Volume2/releases |
 
@@ -71,16 +71,6 @@ The installer asks its normal setup questions again on an upgrade, and the inter
 Settings → **System** tab → disable **Notify about new version**, or update to the latest version.
 
 ## Installation problems
-
-### "Couldn't read TOC. Aborting"
-
-The most common install failure. There are three causes — work through them in order:
-
-1. **The installer is being run from inside the ZIP.** Unpack the archive to a real folder first, then run the `.exe`.
-2. **The path is too long or too complex.** Copy the installer to the root of `C:\` — a folder with a short, simple name — and run it from there.
-3. **A non-ASCII character in the folder name.** Unpacking can create a folder named, for example, `Volume² v1.1.8.461`; the superscript **²** breaks the installer. Rename the folder to `Volume2 v1.1.8.461` and it installs normally.
-
-If none of those apply, re-download the installer — a corrupt download produces the same message.
 
 ### Nothing happens when I launch it
 
